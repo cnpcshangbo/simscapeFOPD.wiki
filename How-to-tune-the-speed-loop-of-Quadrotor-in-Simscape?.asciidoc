@@ -1,0 +1,8 @@
+All the related files can be accessed from: 
+https://github.com/cnpcshangbo/simscapeFOPD
+Before tuning the speed loop, the pitch step response and roll step response should be checked.
+In this model, we need to give a step input for both pitch and roll.
+We need to launch the Simulink project first and then open the Quadrotor model from the project shortcuts.
+In the root diagram, we can see 
+
+This figures shows how to configure a step input.
