@@ -13,4 +13,4 @@ This figures shows how to configure a step input.
 Set the step final value:
 ![image](https://user-images.githubusercontent.com/4831029/35901646-b06213c2-0c12-11e8-8a33-877ba5466793.png)
 
-Then close the project and run the script file called "run_simulink_plot.m"
+Then launch the project and run the model.
