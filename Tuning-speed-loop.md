@@ -1,0 +1,1 @@
+I followed https://github.com/cnpcshangbo/simscapeFOPD/issues/2 to get a speed curve and then I changed the speed setpoint to step function according to this: https://github.com/cnpcshangbo/simscapeFOPD/issues/4. After that I was able to get speed loop step response like this:
